@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premier Legal Associates</title>
+<link rel="stylesheet" href="lawfirm.css">
+</head>
+<body>
+    <nav>
+    <h2>Premier Legal Associates</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#practice">Practice Areas</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="hero">
+    <h1>Trusted Legal Representation</h1>
+    <p>Professional. Experienced. Dedicated to Your Success.</p>
+    <button onclick="scrollToContact()">Book Consultation</button>
+</div>
+<section id="about">
+    <h2>About Us</h2>
+    <p>We are a full-service law firm providing high-quality legal solutions to individuals and businesses.</p>
+</section>
+
+<section id="practice">
+    <h2>Practice Areas</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Family Law</h3>
+            <p>Divorce, child custody, and family legal matters.</p>
+        </div>
+        <div class="card">
+            <h3>Criminal Defense</h3>
+            <p>Strong representation in criminal cases.</p>
+        </div>
+         <div class="card">
+            <h3>Corporate Law</h3>
+            <p>Legal services for businesses and startups.</p>
+        </div>
+        <div class="card">
+            <h3>Real Estate</h3>
+            <p>Property transactions and dispute resolution.</p>
+        </div>
+    </div>
+</section>
+<section id="team" class="team">
+    <h2>Our Attorneys</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe" alt="Attorney">
+            <h3>Jane Mwangi</h3>
+            <p>Senior Partner</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39" alt="Attorney">
+            <h3>David Otieno</h3>
+            <p>Criminal Defense Lawyer</p>
+        </div>
+    </div>
+</section>
+<section>
+    <h2>Client Testimonials</h2>
+    <div class="testimonial">
+        <p>"The team handled my case with professionalism and care. Highly recommended!"</p>
+        <strong>- Satisfied Client</strong>
+    </div>
+</section>
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="return submitForm()">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="submit-btn">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Premier Legal Associates. All Rights Reserved.</p>
+</footer>
+
+<script src="LAWFIRM.js"></script>
+</body>
+</html>
